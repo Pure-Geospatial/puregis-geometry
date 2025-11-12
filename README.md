@@ -1,2 +1,3 @@
-# puregis-repo-template
-Template for most PureGIS package repos.
+# PureGIS (puregis-geometry)
+
+> Contains functions related to vector data
